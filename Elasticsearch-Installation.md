@@ -6,14 +6,14 @@
 1. Configuring Elasticsearch (Generic install Elasticsearch 5.0-5.5 (mapper-attachments))
    * Download and install via https://www.elastic.co/downloads/elasticsearch (5.0-5.5)
    * Install the Attachment plugin
-       sudo /usr/share/elasticsearch/bin/elasticsearch-plugin install mapper-attachments
+     * sudo /usr/share/elasticsearch/bin/elasticsearch-plugin install mapper-attachments
    * Setting vm.max_map_count for Elasticsearch
-       sudo sysctl -w vm.max_map_count=262144
+      * sudo sysctl -w vm.max_map_count=262144
  
    * Enable and start the elasticsearch 
-      sudo systemctl restart elasticsearch
-      sudo systemctl enable  elasticsearch
-      sudo systemctl status elasticsearch
+      * sudo systemctl restart elasticsearch
+      * sudo systemctl enable  elasticsearch
+      * sudo systemctl status elasticsearch
  
  
 
