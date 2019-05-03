@@ -14,6 +14,4 @@ Enter http://localhost in browser
 If Shows like below means installation is ok:
 
 
-
-
 Remarks: https://websiteforstudents.com/setup-nginx-reverse-proxy-apache2-ubuntu-17-04-17-10/
