@@ -5,7 +5,8 @@
 ## Update system with the following command
   `sudo apt-get update`
 
-## sudo apt -y install software-properties-common pwgen git dnsutils imagemagick build-essential python
+## Install Required dependencies 
+   `sudo apt -y install software-properties-common pwgen git dnsutils imagemagick build-essential python`
 
 
 
