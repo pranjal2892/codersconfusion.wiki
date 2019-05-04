@@ -8,5 +8,6 @@
 ## Install Required dependencies 
    `sudo apt -y install software-properties-common pwgen git dnsutils imagemagick build-essential python`
 
-
+## Mailtrain fundamentally depends upon node js, so node js must be installed on system
+   `sudo apt-get install nodejs`
 
